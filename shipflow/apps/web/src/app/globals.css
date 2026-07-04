@@ -1,0 +1,26 @@
+/* Astryx cascade layers — order matters (see PRD §3, packages/ui/src/brandTheme.ts).
+   reset -> component base styles -> our brand theme token overrides. */
+@import '@astryxdesign/core/reset.css';
+@import '@astryxdesign/core/astryx.css';
+@import '@astryxdesign/theme-neutral/theme.css';
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Minimal, solid-color focus ring — no glow/gradient, consistent with the
+   "completely minimalistic" mandate. */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

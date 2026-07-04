@@ -1,0 +1,49 @@
+{
+  "name": "@shipflow/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@trpc/client": "^11.0.0",
+    "@trpc/server": "^11.0.0",
+    "@trpc/react-query": "^11.0.0",
+    "@tanstack/react-query": "^5.62.0",
+    "superjson": "^2.2.1",
+    "ai": "^5.0.0",
+    "@ai-sdk/react": "^2.0.0",
+    "zod": "^3.25.76",
+    "@dnd-kit/core": "^6.1.0",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@astryxdesign/core": "^0.1.2",
+    "@astryxdesign/theme-neutral": "^0.1.2",
+    "@shipflow/ui": "workspace:*",
+    "@shipflow/auth": "workspace:*",
+    "@shipflow/api": "workspace:*",
+    "@shipflow/db": "workspace:*",
+    "@shipflow/ai": "workspace:*",
+    "@shipflow/github": "workspace:*",
+    "@shipflow/billing": "workspace:*",
+    "@shipflow/inngest": "workspace:*",
+    "@shipflow/config": "workspace:*",
+    "server-only": "^0.0.1",
+    "better-auth": "^1.2.0",
+    "lucide-react": "^1.18.0",
+    "drizzle-orm": "^0.45.2",
+    "inngest": "^3.54.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}

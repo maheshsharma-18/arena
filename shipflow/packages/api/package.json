@@ -1,0 +1,24 @@
+{
+  "name": "@shipflow/api",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@trpc/server": "^11.0.0",
+    "superjson": "^2.2.1",
+    "zod": "^3.25.76",
+    "@shipflow/db": "workspace:*",
+    "@shipflow/auth": "workspace:*",
+    "@shipflow/ai": "workspace:*",
+    "@shipflow/github": "workspace:*",
+    "@shipflow/billing": "workspace:*",
+    "@shipflow/inngest": "workspace:*",
+    "@shipflow/config": "workspace:*",
+    "drizzle-orm": "^0.45.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
